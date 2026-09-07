@@ -4,6 +4,7 @@
 
 | Project | Focus | Technical Highlights |
 |---|---|---|
+| [AgentMage](https://github.com/AaronNHorvitz/AgentMage) | Portable local-first AI agent | Runs entirely on your own machine on any open-weight model — no cloud, no data leaving the device. Rust runtime with deterministic effect gating, an independent verifier, an event-sourced journal, operation-scoped credentials, and encrypted durable state; built for people who hold confidential information. Pre-release, Business Source License 1.1 |
 | [CodingMage](https://github.com/AaronNHorvitz/CodingMage) | Multi-agent engineering coordinator | Multi-agent coding tool: AI agents take team-lead and senior-reviewer roles over isolated implementation pods, with deny-first permissions, deterministic review gates, and restart-safe long-running campaigns |
 | [Agent Gatsby](https://github.com/AaronNHorvitz/Agent-Gatsby) | Local-first GenAI pipeline | Deterministic state machine, quote verification, bounded expansion loops, hallucination control, multilingual output |
 | [Labels On Tap](https://github.com/AaronNHorvitz/Labels-On-Tap) | AI verification & compliance | Local-first ML compliance engine using OCR/NLP, deterministic matching, FastAPI, Docker, and human-in-the-loop review |
@@ -16,6 +17,12 @@
 ---
 
 ## Project Portfolio Narrative
+
+### AgentMage
+
+A portable, local-first AI agent that runs entirely on the user's own machine on any open-weight model, with no cloud dependency and no data leaving the device. The Rust runtime owns every effect: models propose actions, and deterministic gating, an independent verifier, an event-sourced journal, and operation-scoped credentials decide what actually happens. Built for professionals who hold information under a duty of confidentiality. Pre-release; source available under the Business Source License 1.1.
+
+**Key themes:** local-first AI, open-weight models, deterministic verification, hardened runtime, Rust, confidentiality by design.
 
 ### CodingMage
 
