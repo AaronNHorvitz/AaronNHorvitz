@@ -19,58 +19,69 @@
 ## Project Portfolio Narrative
 
 ### AgentMage
+*Local-first AI agent harness · Pre-alpha / In development*
 
-A portable, local-first AI agent that runs entirely on the user's own machine on any open-weight model, with no cloud dependency and no data leaving the device. The Rust runtime owns every effect: models propose actions, and deterministic gating, an independent verifier, an event-sourced journal, and operation-scoped credentials decide what actually happens. Built for professionals who hold information under a duty of confidentiality. Pre-release; source available under the Business Source License 1.1.
+A Rust-based, local-first AI agent harness built around explicit authorization contracts and bounded workspace tools. The design question it exists to answer is what an agent should be allowed to do, and how that permission is proven rather than assumed. Current work includes isolated read-only worker components and adversarial validation tests. Integrated model workflows and cross-platform releases remain in development. Source available under the Business Source License 1.1.
 
-**Key themes:** local-first AI, open-weight models, deterministic verification, hardened runtime, Rust, confidentiality by design.
+**Key themes:** local-first AI, open-weight models, explicit authorization contracts, bounded tools, Rust, adversarial validation.
 
 ### CodingMage
+*Rust-based multi-agent coding coordinator · In development*
 
-A local multi-agent engineering coordinator that turns a suite of AI models into a development team with a chain of command: a lead that plans and assigns bounded work, isolated pods that implement, and an independent senior reviewer that signs off on the exact commit before integration. The coordinator is the only Git, merge, and credential authority, so long roadmaps run end to end without a human refereeing every step and without any agent acting on the outside world alone.
+A coordinator for supervised Claude Code implementation and independent Codex review, so that the agent writing the code is never the agent approving it. Includes isolated Git worktrees, deterministic checks, commit-bound review records, durable checkpoints, and an initial serial-campaign workflow. Parallel execution and broader interruption recovery remain in development.
 
-**Key themes:** multi-agent orchestration, verified results per token, deny-first permissions, deterministic review gates, restart-safe long builds.
-
-### Agent Gatsby
-
-A local-first AI pipeline built around deterministic workflow control. The project demonstrates how GenAI systems can be constrained, verified, and structured to reduce hallucination risk while still producing useful multilingual output.
-
-**Key themes:** GenAI orchestration, deterministic verification, quote validation, local-first AI, bounded generation loops.
+**Key themes:** multi-agent orchestration, independent review, isolated worktrees, deterministic gates, durable checkpoints, Rust.
 
 ### Labels On Tap
+*ML-assisted alcohol-label verification · Treasury interview project*
 
-A local-first AI verification and compliance system that combines deterministic string matching, OCR/NLP, and human-in-the-loop review. The project demonstrates how AI can assist regulatory triage while preserving auditability.
+A local-first alcohol-label verification prototype, built and publicly deployed for a U.S. Department of the Treasury interview challenge focused on the Alcohol and Tobacco Tax and Trade Bureau. It integrates local docTR OCR, optional DistilRoBERTa evidence scoring, deterministic validation rules, and visual checks of government-warning typography. Delivery included a FastAPI reviewer interface, automated tests, filesystem-backed batch processing with restart recovery, and Docker Compose deployment on AWS Lightsail.
 
-**Key themes:** compliance automation, OCR/NLP, FastAPI, Docker, deterministic matching, human review.
+**Key themes:** regulatory triage, OCR and NLP, deterministic validation, FastAPI, Docker, human-in-the-loop review, cloud deployment.
 
-### LexiChess
+### Agent Gatsby
+*Local-first GenAI pipeline*
 
-A chess tournament and evaluation platform for benchmarking LLMs, chess agents, and custom engines. The project emphasizes reproducibility, legal-move validation, rating updates, persistent storage, and live interaction.
+Built for the U.S. Treasury's supplemental Great Gatsby job application requirement. A deterministic state machine drives open-weight models through evidence extraction, source-backed quotation and citation validation, bounded expansion passes, and configurable word-count checks, followed by Spanish and Mandarin translations. The point is that the control flow is deterministic and the model fills bounded slots inside it.
 
-**Key themes:** LLM evaluation, agent benchmarking, SQLite, FastAPI, PGN exports, live broadcast tooling.
-
-### TopicMiner
-
-A modular Python toolkit for deterministic, high-volume email classification using classical NLP and machine learning methods. It is designed as an auditable alternative to LLM-based classification for narrow-taxonomy tasks.
-
-**Key themes:** LDA, Word2Vec, Doc2Vec, K-Means, Random Forest, XGBoost, deterministic NLP.
+**Key themes:** GenAI orchestration, deterministic state machines, citation validation, bounded generation, multilingual output.
 
 ### AdaptiveLASSO
+*Statistical computing · Published on PyPI*
 
-A statistical computing project implementing adaptive LASSO in Python with a clean workflow inspired by Statsmodels. The project shows applied statistical modeling, packaging, testing, documentation, and reproducibility.
+A Python package implementing adaptive LASSO regression through a Statsmodels-style API, developed and published to PyPI. Includes automated tests for variable selection, penalty handling, and API behavior; documentation and a demonstration notebook; and a GitHub Actions workflow for testing, building, and publishing releases.
 
-**Key themes:** regression, shrinkage, statistical computing, Python packaging, reproducible modeling.
+**Key themes:** regression, shrinkage, statistical computing, Python packaging, CI/CD, reproducible modeling.
+
+### LexiChess
+*LLM benchmarking and interactive chess · Backend MVP; web interface in development*
+
+A chess tournament and evaluation platform for benchmarking LLMs, chess agents, and custom engines. The match pipeline is reproducible, with deterministic legal-move validation, SQLite-backed game storage, tournament scheduling, Elo-style ratings, PGN exports, Stockfish analysis, and pluggable providers for local models. A FastAPI live-broadcast interface adds showmatch controls, moderation workflows, referee commentary, and human-versus-agent play.
+
+**Key themes:** LLM evaluation, agent benchmarking, reproducible pipelines, SQLite, FastAPI, live broadcast tooling.
+
+### TopicMiner
+*Classical NLP email classification*
+
+A modular Python toolkit for email preprocessing, topic discovery, and classification. It combines LDA and embedding-based clustering with Random Forest and XGBoost training, tuning, and evaluation utilities. Designed for narrow-taxonomy classification workflows where fine-tuned classical methods remain competitive with LLM zero-shot at a fraction of the inference cost and latency.
+
+**Key themes:** LDA, Word2Vec, Doc2Vec, K-Means, Random Forest, XGBoost, auditable classification.
 
 ### iSignify
+*Bioinformatics prototype · Developed for Google's Gemma 3n Impact Challenge*
 
-A bioinformatics and AI pipeline focused on local/on-device interpretation and custom k-mer comparison for identifying unique genomic signatures across large datasets.
+A Python and FastAPI pipeline that compares target and background genomes to identify candidate DNA signature regions without a precomputed database. Includes FASTA preprocessing, a custom k-mer comparison, and locally generated Gemma summaries of analysis counts and parameters, so interpretation stays on the device.
 
-**Key themes:** private AI, bioinformatics, k-mer algorithms, local inference, computational efficiency.
+**Key themes:** bioinformatics, k-mer algorithms, on-device inference, data privacy, FastAPI.
 
 ### USTE — Universal Spatial-Temporal Engine
+*Deterministic simulation architecture · Design stage*
 
-A deterministic, multiscale, event-sourced simulation kernel in Rust. It represents an entire universe as a seed, a rulebook, and a clock: compute only what matters at the present moment, store only what deviates from the rules, and replay any moment exactly. The founding trick of Elite and Starflight, rebuilt for modern hardware.
+Architecture and requirements for a planned Rust simulation kernel using procedural generation, event-sourced deviations, and reproducible replay: compute only the present moment, store only what deviates from the rules, and replay any moment exactly. Numerical-reproducibility, persistence, and multiscale simulation contracts are defined. Implementation has not started.
 
-**Key themes:** deterministic simulation, event sourcing, procedural generation, Rust, replay verification, multiscale coordinates.
+**Key themes:** deterministic simulation, event sourcing, procedural generation, replay verification, multiscale coordinates, Rust.
+
+---
 
 ## Professional Background Snapshot
 
@@ -78,53 +89,64 @@ A deterministic, multiscale, event-sourced simulation kernel in Rust. It represe
 
 AI engineering for Treasury business units.
 
-### Gen AI Python Systems Engineer — PwC Advisory Services
+### Gen AI Python Systems Engineer — PwC Advisory, AI Factory / Agent OS team
+*October 2025 to June 2026 · Houston, TX*
 
-Contributed to production-grade Generative AI systems and built modular Python pipeline components for enterprise AI delivery, including object-oriented pipeline architecture, complex data ingestion, Pydantic validation, unit testing, and peer-reviewed code delivery.
+Built and deployed production Generative AI systems, standardizing Python LLM and RAG pipelines for internal clients on LangGraph and MCP architectures, and validated PwC's internal LangGraph wrapper product. Engineered an ETL process for a large multinational telecommunications client to parse and validate multi-sheet, human-entered service-order and renewal workbooks, enforcing business logic and strict verification rules with Pydantic. Analyzed client Swagger and OpenAPI documentation to build automated, read-only API connections from a SOX-compliant Snowflake database into the ingestion pipeline. Designed modular, object-oriented pipeline components for a hybrid-infrastructure ingestion system, wrote unit tests, took part in peer code review under enterprise CI/CD standards, and resolved defects using bug reports and Datadog traces.
 
-### Statistician / Data Scientist, GS-14 — IRS Research, Analytics, and Applied Statistics
+### Data Scientist (Statistician), GS-14 — Internal Revenue Service, Research, Applied Analytics & Statistics
+*November 2021 to September 2025 · Houston, TX*
 
-Led and supported projects involving LLM/RAG interfaces, email classification, audit automation, executive briefings, forecasting, and Python ETL systems.
+Led design and build of an LLM email-classification pipeline: before access to the email data was granted, built a local LLM agent to generate a synthetic training set, then combined API calls to internally hosted LLMs with classical ML classifiers, evaluated using stratified train, validation, and test sampling. Co-led, with SB/SE Revenue Agents, an application automating financial data preparation for audit analysis; pitched and secured unanimous sponsorship from RAAS Directors and SB/SE executives, briefed them throughout, and engineered the Python and SQL ETL pipelines behind it. Supported an internal RAG chatbot giving IRS employees access to over one million pages of the Internal Revenue Manual and the U.S. Tax Code. Conducted an independent technical review of a proposed Gaussian Mixture Model for return selection and delivered findings to leadership. Developed SARIMAX and LOWESS forecasts with prediction intervals for taxpayer interaction volume, including a novel in-time parameter-tuning approach. Assisted in evaluating IBM Cloud Pak for Data, represented the IRS at industry conferences, and created internal Jupyter lessons on machine learning, statistical modeling, and CRISP-DM/SEMMA.
 
-This work combined statistical modeling, automation, technical leadership, and communication with senior federal stakeholders.
+### Data Scientist — McDermott International, Ltd.
+*August 2019 to November 2021 · Houston, TX*
 
-### Data Scientist — McDermott International
+Pair-programmed a workforce management and planning model showing when employees would mobilize and demobilize across project sites, yards, fabrication facilities, and offices worldwide, and built the automated ETL that scraped monthly operational submissions and loaded them into the data warehouse. Produced the company's weekly COVID-19 forecast and long-term scenarios for twelve countries to monitor impacts on multi-billion-dollar active projects, automating extraction from the Johns Hopkins repository, engineering predictions with a custom auto-ARIMA and statistical-learning methods as alternatives to early IHME models, and delivering output directly to Word and PowerPoint for executives. Built the team's Python regression toolset with Statsmodels and scikit-learn. Taught a weekly graduate-level applied statistics and Python course modeled on MITx 6.00.1x; every participating team member earned the certificate.
 
-Built forecasting systems, workforce planning models, Python statistical tooling, and automated executive reporting workflows.
+### Data Scientist — Avangard Innovative (acquired by Waste Management)
+*November 2018 to July 2019 · Houston, TX*
 
-Work included time-series forecasting, statistical learning, internal Python tool development, and applied statistics training.
+Coded, trained, validated, and tested convolutional neural networks for an image-classification model identifying recycled materials. Built a statistical model predicting waste-compactor capacity from discrete, high-noise pressure readings taken during ram cycles, fitting a smooth trend that adjusted in real time as new sensor data arrived, and deployed a model estimating container fullness by normalizing continuous pressure readings pulled via API into percentage-full metrics for client optimization. Evaluated relative machine performance with ANOVA and Tukey range tests, and built SQL queries over JD Edwards warehouse data plus a time-series model for inventory forecasting.
 
-### Data Scientist — Avangard Innovative
+### Earlier career and military service
 
-Developed computer vision models, real-time predictive modeling systems, API normalization workflows, and statistical process analysis tools.
+Founder, The Confidential Advisor LLC, a recruiting agency in Houston, 2010 to 2018. Executive Recruiter and Business Development, Qualitec Technical Services, Houston, 2005 to 2008.
 
-Work included CNN image classification, sensor-data modeling, API-driven normalization, ANOVA/Tukey testing, SQL, and time-series forecasting.
+United States Army, 2000 to 2004. Airborne Ranger, 2nd Ranger Battalion; Infantry, 1-23 Stryker Brigade. Honorable discharge, Good Conduct Medal.
+
+---
+
+## Education
+
+**MS, Analytics / Data Science** — Texas A&M University, Department of Statistics, 2018
+**MS, Statistical Data Science** — Texas A&M University, Department of Statistics, in progress
+**BS, Economics** — University of Houston, 2010
+**BS, Political Science** — Texas A&M University, 2000
 
 ---
 
 ## Technical Stack
 
-### Languages & Core Tools
+### GenAI & Agents
 
-Python · SQL · Linux · GitHub · GitLab · VS Code · JupyterLab
+LLMs · RAG · Agentic Workflows · LangGraph / MCP · Local-First Inference with Open-Weight Models · Synthetic Data Generation · Hallucination Controls · Human-in-the-Loop Review
 
-### Data Science & Machine Learning
+### Machine Learning & Deep Learning
 
-Pandas · NumPy · Scikit-Learn · Statsmodels · PyTorch · XGBoost · Random Forests · LDA · Word2Vec · Doc2Vec
+Scikit-Learn · PyTorch · XGBoost · Random Forests · CNNs · NLP (LDA, Word2Vec, Doc2Vec) · Gaussian Mixture Models
 
-### GenAI & Engineering
+### Statistics & Forecasting
 
-LLMs · RAG · Agentic Workflows · FastAPI · Docker · Pydantic · SQLite · Local-First AI · Human-in-the-Loop Review
+SARIMAX · auto-ARIMA · LOWESS · Survival Analysis · Regression and Shrinkage (adaptive LASSO) · ANOVA / Tukey · Experimental Design · Stratified Sampling
 
-### Statistical Methods
+### Data Engineering
 
-Time Series · SARIMAX · LOWESS · Regression · Classification · Multivariate Analysis · Forecasting · Shrinkage Methods
+Python ETL · Pydantic Validation · SQL · Snowflake · Swagger / OpenAPI Integration · API Ingestion · FastAPI · Docker · SQLite · AWS
 
-### Engineering Practices
+### Languages & Engineering Practice
 
-Unit Testing · Code Review · Modular Architecture · ETL Automation · Data Validation · Reproducible Workflows · Documentation
-
----
+Python · Rust · SQL · Linux · Unit Testing · Peer Code Review · Git-Based CI/CD · GitHub / GitLab · Datadog · Agile Delivery · VS Code · JupyterLab · Codex · Claude Code · Gemini Code Assist · R, SAS, JMP (academic)
 
 ## Portfolio Principles
 
