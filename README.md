@@ -4,7 +4,6 @@
 
 | Project | Focus | Technical Highlights |
 |---|---|---|
-| [CodingMage](https://github.com/AaronNHorvitz/CodingMage) | Rust-based multi-agent coding coordinator<br>*In development* | Developing a coordinator for supervised Claude Code implementation and independent Codex review. Includes isolated Git worktrees, deterministic checks, commit-bound review records, durable checkpoints, and an initial serial-campaign workflow. Parallel execution and broader interruption recovery remain in development. |
 | [Labels On Tap](https://github.com/AaronNHorvitz/Labels-On-Tap) | ML-assisted alcohol-label verification<br>*Treasury interview project* | Built and publicly deployed a local-first alcohol-label verification prototype for a U.S. Department of the Treasury interview challenge focused on the Alcohol and Tobacco Tax and Trade Bureau (TTB). Integrated local docTR OCR, optional DistilRoBERTa evidence scoring, deterministic validation rules, and visual checks of government-warning typography. Implemented a FastAPI reviewer interface, automated tests, filesystem-backed batch processing with restart recovery, and Docker Compose deployment on AWS Lightsail. |
 | [Agent Gatsby](https://github.com/AaronNHorvitz/Agent-Gatsby) | Local-first GenAI pipeline<br>*Treasury interview project* | Built for the U.S. Treasury's supplemental Great Gatsby job application requirement. Uses a deterministic state machine and open-weight models to coordinate evidence extraction, source-backed quotation and citation validation, bounded expansion passes, and configurable word-count checks, followed by Spanish and Mandarin translations. |
 | [AdaptiveLASSO](https://github.com/AaronNHorvitz/AdaptiveLASSO) | Statistical computing<br>*Published on PyPI* | Developed and published a Python package implementing adaptive LASSO regression through a Statsmodels-style API. Includes automated tests for variable selection, penalty handling, and API behavior; documentation and a demonstration notebook; and a GitHub Actions workflow for testing, building, and publishing releases. |
@@ -15,13 +14,6 @@
 ---
 
 ## Project Portfolio Narrative
-
-### CodingMage
-*Rust-based multi-agent coding coordinator · In development*
-
-A coordinator for supervised Claude Code implementation and independent Codex review, so that the agent writing the code is never the agent approving it. Includes isolated Git worktrees, deterministic checks, commit-bound review records, durable checkpoints, and an initial serial-campaign workflow. Parallel execution and broader interruption recovery remain in development.
-
-**Key themes:** multi-agent orchestration, independent review, isolated worktrees, deterministic gates, durable checkpoints, Rust.
 
 ### Labels On Tap
 *ML-assisted alcohol-label verification · Treasury interview project*
