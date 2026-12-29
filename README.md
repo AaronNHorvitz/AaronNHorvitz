@@ -1,5 +1,17 @@
 ![Aaron Horvitz GitHub Portfolio Banner](./assets/banner.svg)
 
+## Flagship Open-Source Organization — [Isago AI](https://github.com/IsagoAI)
+
+Creator and maintainer of **[Isago AI](https://github.com/IsagoAI)** (`Apache-2.0`), a local-first AI software stack in Rust and TypeScript built around OS sandboxing, single-use human approvals, and predictable cost — run local open-weight models on hardware you own, or opt in to existing CLI subscriptions and pay-per-token cloud APIs under one governed control plane.
+
+| Project | Focus | Technical Highlights |
+|---|---|---|
+| [AgentMagik](https://github.com/IsagoAI/AgentMagik) | Linux AI desktop workspace & host<br>*Rust + TypeScript · v0.1 Preview* | Native Rust WebView desktop app (`wry`/`tao`) and React/TypeScript workbench for `bubblewrap`-confined local `llama.cpp` GGUF inference (Vulkan/CUDA + VRAM/RAM planning) or opt-in CLI subscriptions and BYOK cloud models. Features a hard **Private Mode** air-gap toggle, deterministic outbound DLP guardrails, desktop-keyring secret isolation, local OpenAI-compatible and `/v1/systemone` APIs, and explicit human approvals for ACP/MCP agents and local companion services (Mods). |
+| [AgentMage](https://github.com/IsagoAI/AgentMage) | Headless sandboxed agent runtime<br>*Rust · v0.1 Preview* | Memory-safe (`#![forbid(unsafe_code)]`) headless agent runtime separating execution boundaries from UI. Enforces typed capability permissions, single-use SHA-256 preview-bound `control.token` approvals, Linux `bubblewrap`/Landlock/seccomp/cgroup sandboxing, encrypted SQLCipher operational storage with shadow-staged rekeying, durable budgeted DAG workflows, attenuated multi-agent coordination, and a unified local HTTP v1 / MCP / ACP / CLI surface. |
+| [MediaMagik](https://github.com/IsagoAI/MediaMagik) | Local 4-modality creative media service (Mod)<br>*Rust · v0.1 Preview* | Memory-safe (`#![forbid(unsafe_code)]`) standalone or attachable media service (images, video, speech, music) behind one authenticated loopback HTTP v1 / OpenAPI 3.1.0 API and MCP tool catalog. Enforces `openat2` asset vault confinement, zero-pickle binary weight inspection, shared-GPU VRAM lease handshakes, and a fail-closed `private_mode` interlock over strictly opt-in BYOK cloud adapters. |
+
+---
+
 ## Featured Portfolio Projects
 
 | Project | Focus | Technical Highlights |
@@ -14,6 +26,13 @@
 ---
 
 ## Project Portfolio Narrative
+
+### Isago AI — AgentMagik, AgentMage & MediaMagik
+*Local-first AI workspace, sandboxed agent runtime & modular media service · Apache-2.0 (`v0.1.0-preview`)*
+
+[Isago AI](https://github.com/IsagoAI) is an open-source systems stack built to let individuals and teams run AI locally on hardware they own — or opt in to existing CLI subscriptions and pay-per-token cloud APIs — without surrendering execution control. **[AgentMagik](https://github.com/IsagoAI/AgentMagik)** provides the Linux desktop workspace, local `llama.cpp` model governor, deterministic outbound DLP guardrails, and approval UI; **[AgentMage](https://github.com/IsagoAI/AgentMage)** provides the headless OS-sandboxed agent runtime with typed capability grants, single-use digest-pinned approvals, encrypted SQLCipher durability, and budgeted multi-agent DAG workflows; and **[MediaMagik](https://github.com/IsagoAI/MediaMagik)** demonstrates the external Mod architecture for 4-modality local media generation over loopback HTTP and MCP.
+
+**Key themes:** Rust systems engineering, OS sandboxing (`bubblewrap`, Landlock, cgroups), human-in-the-loop approvals, local LLM inference (`llama.cpp` / GGUF), MCP & ACP protocols, SQLCipher, OpenAPI 3.1, predictable cost governance.
 
 ### Labels On Tap
 *ML-assisted alcohol-label verification · Treasury interview project*
@@ -63,7 +82,7 @@ A Python and FastAPI pipeline that compares target and background genomes to ide
 
 ### GenAI & Agents
 
-LLMs · RAG · Agentic Workflows · LangGraph / MCP · Local-First Inference with Open-Weight Models · Synthetic Data Generation · Hallucination Controls · Human-in-the-Loop Review
+LLMs · RAG · Agentic Workflows · MCP · ACP · LangGraph · Local-First Inference (`llama.cpp` / GGUF) · Opt-In Cloud & CLI Orchestration · Outbound DLP & Hallucination Controls · Human-in-the-Loop Approvals
 
 ### Machine Learning & Deep Learning
 
@@ -75,11 +94,11 @@ SARIMAX · auto-ARIMA · LOWESS · Survival Analysis · Regression and Shrinkage
 
 ### Data Engineering
 
-Python ETL · Pydantic Validation · SQL · Snowflake · Swagger / OpenAPI Integration · API Ingestion · FastAPI · Docker · SQLite · AWS
+Python ETL · Pydantic Validation · SQL · SQLite / SQLCipher · Snowflake · OpenAPI 3.1 / Swagger · API Ingestion · FastAPI · Docker · AWS
 
 ### Languages & Engineering Practice
 
-Python · Rust · SQL · Linux · Unit Testing · Peer Code Review · Git-Based CI/CD · GitHub / GitLab · Datadog · Agile Delivery · VS Code · JupyterLab · Codex · Claude Code · Gemini Code Assist · R, SAS, JMP
+Rust · Python · TypeScript / React · SQL · Linux (`bubblewrap`, Landlock, `systemd`) · Unit & Integration Testing · Peer Code Review · Git-Based CI/CD · GitHub / GitLab · Datadog · Agile Delivery · VS Code · JupyterLab · Codex · Claude Code · Gemini Code Assist · R, SAS, JMP
 
 ---
 
@@ -103,5 +122,7 @@ My preferred approach is pragmatic: use GenAI where it adds value, use classical
 Please use the contact and social links in my GitHub profile sidebar.
 
 GitHub: [github.com/AaronNHorvitz](https://github.com/AaronNHorvitz)
+
+Isago AI: [github.com/IsagoAI](https://github.com/IsagoAI)
 
 LinkedIn: [linkedin.com/in/aaron-horvitz-a666215](https://www.linkedin.com/in/aaron-horvitz-a666215)
