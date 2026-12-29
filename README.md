@@ -1,7 +1,7 @@
 ![Aaron Horvitz GitHub Portfolio Banner](./assets/banner.svg)
 
 <p align="center">
-  <a href="./assets/A-Horvitz-Consulting-Resume.pdf"><img src="https://img.shields.io/badge/Resume-Download%20PDF-0b7a5f?style=for-the-badge" alt="Download Resume (PDF)" /></a>
+  <a href="./assets/Aaron-N-Horvitz-Resume.pdf"><img src="https://img.shields.io/badge/Resume-Download%20PDF-0b7a5f?style=for-the-badge" alt="Download Resume (PDF)" /></a>
   &nbsp;
   <a href="https://github.com/IsagoAI"><img src="https://img.shields.io/badge/Isago%20AI-Open--Source%20Stack-2f4858?style=for-the-badge" alt="Isago AI" /></a>
   &nbsp;
@@ -129,7 +129,7 @@ My preferred approach is pragmatic: use GenAI where it adds value, use classical
 
 Please use the contact and social links in my GitHub profile sidebar.
 
-Resume: [Download A Horvitz Consulting Resume (PDF)](./assets/A-Horvitz-Consulting-Resume.pdf)
+Resume: [Download Aaron N Horvitz Resume (PDF)](./assets/Aaron-N-Horvitz-Resume.pdf)
 
 GitHub: [github.com/AaronNHorvitz](https://github.com/AaronNHorvitz)
 
