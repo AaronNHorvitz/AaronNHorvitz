@@ -1,5 +1,13 @@
 ![Aaron Horvitz GitHub Portfolio Banner](./assets/banner.svg)
 
+<p align="center">
+  <a href="./assets/A-Horvitz-Consulting-Resume.pdf"><img src="https://img.shields.io/badge/Resume-Download%20PDF-0b7a5f?style=for-the-badge" alt="Download Resume (PDF)" /></a>
+  &nbsp;
+  <a href="https://github.com/IsagoAI"><img src="https://img.shields.io/badge/Isago%20AI-Open--Source%20Stack-2f4858?style=for-the-badge" alt="Isago AI" /></a>
+  &nbsp;
+  <a href="https://www.linkedin.com/in/aaron-horvitz-a666215"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge" alt="LinkedIn" /></a>
+</p>
+
 ## Flagship Open-Source Organization — [Isago AI](https://github.com/IsagoAI)
 
 Creator and maintainer of **[Isago AI](https://github.com/IsagoAI)** (`Apache-2.0`), a local-first AI software stack in Rust and TypeScript built around OS sandboxing, single-use human approvals, and predictable cost — run local open-weight models on hardware you own, or opt in to existing CLI subscriptions and pay-per-token cloud APIs under one governed control plane.
@@ -94,11 +102,11 @@ SARIMAX · auto-ARIMA · LOWESS · Survival Analysis · Regression and Shrinkage
 
 ### Data Engineering
 
-Python ETL · Pydantic Validation · SQL · SQLite / SQLCipher · Snowflake · OpenAPI 3.1 / Swagger · API Ingestion · FastAPI · Docker · AWS
+Python ETL · Pydantic Validation · SQL · SQLite / SQLCipher · OpenAPI 3.1 · API Ingestion · FastAPI · Docker · AWS
 
 ### Languages & Engineering Practice
 
-Rust · Python · TypeScript / React · SQL · Linux (`bubblewrap`, Landlock, `systemd`) · Unit & Integration Testing · Peer Code Review · Git-Based CI/CD · GitHub / GitLab · Datadog · Agile Delivery · VS Code · JupyterLab · Codex · Claude Code · Gemini Code Assist · R, SAS, JMP
+Python · SQL · Linux (`bubblewrap`, Landlock, `systemd`) · Rust & TypeScript (AI-assisted systems projects) · Unit & Integration Testing · Peer Code Review · Git-Based CI/CD · GitHub / GitLab · Datadog · Agile Delivery · VS Code · JupyterLab · Antigravity · Claude Code · Codex · Gemini Code Assist · R, SAS, JMP
 
 ---
 
@@ -120,6 +128,8 @@ My preferred approach is pragmatic: use GenAI where it adds value, use classical
 ## Connect
 
 Please use the contact and social links in my GitHub profile sidebar.
+
+Resume: [Download A Horvitz Consulting Resume (PDF)](./assets/A-Horvitz-Consulting-Resume.pdf)
 
 GitHub: [github.com/AaronNHorvitz](https://github.com/AaronNHorvitz)
 
