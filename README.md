@@ -3,28 +3,30 @@
 <p align="center">
   <a href="./assets/Aaron-N-Horvitz-Resume.pdf"><img src="https://img.shields.io/badge/Resume-Download%20PDF-0b7a5f?style=for-the-badge" alt="Download Resume (PDF)" /></a>
   &nbsp;
-  <a href="https://github.com/IsagoAI"><img src="https://img.shields.io/badge/Isago%20AI-Open--Source%20Stack-111827?style=for-the-badge" alt="Isago AI" /></a>
+  <a href="#flagship-ai-stack--isago-ai"><img src="https://img.shields.io/badge/Isago%20AI-v0.2%20Launching%20Jan%202027-111827?style=for-the-badge" alt="Isago AI" /></a>
   &nbsp;
   <a href="https://www.linkedin.com/in/aaron-horvitz-a666215"><img src="https://img.shields.io/badge/LinkedIn-Connect-0a66c2?style=for-the-badge" alt="LinkedIn" /></a>
 </p>
 
 <p align="center">
   <strong>Applied AI Systems · Statistical Machine Learning · Local-First Rust Infrastructure</strong><br/>
-  Building <a href="https://github.com/IsagoAI"><strong>Isago AI</strong></a> — <em>local-first by default, hybrid by choice: run open-weight models, persistent memory, and sandboxed agents on hardware you own, with zero telemetry.</em>
+  Building <a href="#flagship-ai-stack--isago-ai"><strong>Isago AI</strong></a> — <em>local-first by default, hybrid by choice: run open-weight models, persistent memory, and sandboxed agents on hardware you own, with zero telemetry.</em>
 </p>
 
 ---
 
-## Flagship Open-Source Stack — [Isago AI](https://github.com/IsagoAI) (`Apache-2.0`)
+## Flagship AI Stack — Isago AI
 
-Most AI stacks force a bad trade: hand your memory, prompts, and keys to a single cloud lab — or stitch together fragile local scripts with zero guardrails. **[Isago AI](https://github.com/IsagoAI)** is a composable, open-source Rust + TypeScript stack built for **data sovereignty, OS-level confinement, and human-in-the-loop control** over open protocols (`openCypher`, `PostgreSQL Wire`, `MCP`, `ACP`, `Arrow`, OpenAI-compatible loopback HTTP).
+> **Release Status:** Currently in **private pre-release security hardening** ahead of the **January 2027 `v0.2` public launch**. Repository read access and live architecture walkthroughs are available immediately upon request for technical interviews and engineering reviews.
+
+Most AI stacks force a bad trade: hand your memory, prompts, and keys to a single cloud lab — or stitch together fragile local scripts with zero guardrails. **Isago AI** is a composable Rust + TypeScript stack built for **data sovereignty, OS-level confinement, and human-in-the-loop control** over open protocols (`openCypher`, `PostgreSQL Wire`, `MCP`, `ACP`, `Arrow`, OpenAI-compatible loopback HTTP).
 
 | System | Role | What Makes It Different |
 |---|---|---|
-| **[`USTE`](https://github.com/IsagoAI/USTE)**<br>*Rust · `v1.0.0-rc.1` (pre-audit)* | **Encrypted Graph, Vector & Agent Memory Engine** | **Own your AI's memory — don't rent it.** Single-binary encrypted multimodel database uniting **openCypher 9** (`3,897/3,897` TCK), SQL, BM25 + AEAD HNSW vectors, bitemporal time travel, exact byte-span citations, cryptographic erasure, an embedded **WebGL2 3D Memory Explorer**, and offline post-quantum (`Ed25519 + ML-DSA-87`) proofs across HTTP, PGWire v3, MCP, Arrow, and 8 language bindings. *(Prebuilt Linux binaries live.)* |
-| **[`AgentMagik`](https://github.com/IsagoAI/AgentMagik)**<br>*Rust + TS · `v0.1 Preview`* | **Local-First AI Desktop Workspace & Model Host** | **Your AI command center — zero cloud lock-in.** Native Rust WebView workbench (`wry`/`tao`) running `bubblewrap`-confined local `llama.cpp` GGUFs (Vulkan/CUDA, Flash Attention, eviction-aware VRAM/RAM planning) alongside opt-in CLI subscriptions and BYOK cloud APIs. Built with a hard air-gapped **Private Mode**, deterministic Rust outbound DLP/PII guardrails, OS-keyring secret isolation, explicit approval gates, and 1-click open-format exit export. |
-| **[`AgentMage`](https://github.com/IsagoAI/AgentMage)**<br>*Rust · `v0.1 Preview`* | **Headless OS-Sandboxed Agent Runtime** | **Autonomous agents without handing over the keys.** `#![forbid(unsafe_code)]` execution kernel separating agent authority from the UI: typed capability grants, split auth tokens, single-use SHA-256 preview-bound human approvals, Linux `bubblewrap`/Landlock/seccomp/cgroup confinement, encrypted SQLCipher durability, budgeted DAG workflows, and unified HTTP v1 / MCP / ACP / CLI interfaces. |
-| **[`MediaMagik`](https://github.com/IsagoAI/MediaMagik)**<br>*Rust · `v0.1 Preview`* | **Local 4-Modality Creative Media Service (Mod)** | **Images, video, speech, and music on your own GPU.** `#![forbid(unsafe_code)]` standalone or attachable Rust service unifying local `stable-diffusion.cpp` and offline `piper` TTS behind an authenticated OpenAPI 3.1 + MCP surface. Enforces `openat2` vault confinement, zero-pickle binary weight verification, shared-GPU VRAM lease handshakes, post-quantum preferred TLS (`X25519MLKEM768`), and fail-closed Private Mode interlocks. |
+| **`USTE`**<br>*Rust · `v1.0.0-rc.1` (private hardening)* | **Encrypted Graph, Vector & Agent Memory Engine** | **Own your AI's memory — don't rent it.** Single-binary encrypted multimodel database uniting **openCypher 9** (`3,897/3,897` TCK), SQL, BM25 + AEAD HNSW vectors, bitemporal time travel, exact byte-span citations, cryptographic erasure, an embedded **WebGL2 3D Memory Explorer**, and offline post-quantum (`Ed25519 + ML-DSA-87`) proofs across HTTP, PGWire v3, MCP, Arrow, and 8 language bindings. |
+| **`AgentMagik`**<br>*Rust + TS · `v0.2` in hardening* | **Local-First AI Desktop Workspace & Model Host** | **Your AI command center — zero cloud lock-in.** Native Rust WebView workbench (`wry`/`tao`) running `bubblewrap`-confined local `llama.cpp` GGUFs (Vulkan/CUDA, Flash Attention, eviction-aware VRAM/RAM planning) alongside opt-in CLI subscriptions and BYOK cloud APIs. Built with a hard air-gapped **Private Mode**, deterministic Rust outbound DLP/PII guardrails, OS-keyring secret isolation, explicit approval gates, and 1-click open-format exit export. |
+| **`AgentMage`**<br>*Rust · `v0.2` in hardening* | **Headless OS-Sandboxed Agent Runtime** | **Autonomous agents without handing over the keys.** `#![forbid(unsafe_code)]` execution kernel separating agent authority from the UI: typed capability grants, split auth tokens, single-use SHA-256 preview-bound human approvals, Linux `bubblewrap`/Landlock/seccomp/cgroup confinement, encrypted SQLCipher durability, budgeted DAG workflows, and unified HTTP v1 / MCP / ACP / CLI interfaces. |
+| **`MediaMagik`**<br>*Rust · `v0.2` in hardening* | **Local 4-Modality Creative Media Service (Mod)** | **Images, video, speech, and music on your own GPU.** `#![forbid(unsafe_code)]` standalone or attachable Rust service unifying local `stable-diffusion.cpp` and offline `piper` TTS behind an authenticated OpenAPI 3.1 + MCP surface. Enforces `openat2` vault confinement, zero-pickle binary weight verification, shared-GPU VRAM lease handshakes, post-quantum preferred TLS (`X25519MLKEM768`), and fail-closed Private Mode interlocks. |
 
 ```mermaid
 flowchart LR
@@ -57,9 +59,9 @@ flowchart LR
 <summary><strong>Deep-Dive Engineering Narratives (Click to Expand)</strong></summary>
 
 ### Isago AI — `USTE`, `AgentMagik`, `AgentMage` & `MediaMagik`
-*Encrypted graph & agent memory engine, local-first AI workspace, sandboxed agent runtime & modular media service · Apache-2.0 (`USTE v1.0.0-rc.1` · `v0.1.0-preview`)*
+*Encrypted graph & agent memory engine, local-first AI workspace, sandboxed agent runtime & modular media service · Private pre-release hardening (`v0.2` launching Jan 2027)*
 
-[Isago AI](https://github.com/IsagoAI) is built so individuals and engineering teams can run AI on hardware they control — or opt in to existing CLI subscriptions and pay-per-token cloud APIs — without surrendering data ownership or execution authority. **`USTE`** anchors the stack with an encrypted, single-binary graph/SQL/vector/bitemporal database and offline post-quantum proof verification; **`AgentMagik`** delivers the Linux desktop workbench, local `llama.cpp` VRAM/RAM governor, outbound DLP guardrails, and approval UI; **`AgentMage`** isolates tool execution inside OS sandboxes with single-use SHA-256 preview-bound approvals and budgeted DAG workflows; and **`MediaMagik`** proves the external Mod architecture for local image, video, speech, and music generation over authenticated loopback HTTP and MCP.
+**Isago AI** is built so individuals and engineering teams can run AI on hardware they control — or opt in to existing CLI subscriptions and pay-per-token cloud APIs — without surrendering data ownership or execution authority. **`USTE`** anchors the stack with an encrypted, single-binary graph/SQL/vector/bitemporal database and offline post-quantum proof verification; **`AgentMagik`** delivers the Linux desktop workbench, local `llama.cpp` VRAM/RAM governor, outbound DLP guardrails, and approval UI; **`AgentMage`** isolates tool execution inside OS sandboxes with single-use SHA-256 preview-bound approvals and budgeted DAG workflows; and **`MediaMagik`** proves the external Mod architecture for local image, video, speech, and music generation over authenticated loopback HTTP and MCP.
 
 **Core themes:** Rust systems engineering · encrypted graph & vector databases (`openCypher`, PGWire v3, BM25/HNSW, bitemporal time travel) · cryptographic erasure & post-quantum proofs (`Ed25519 + ML-DSA-87`) · OS confinement (`bubblewrap`, Landlock, seccomp, cgroups) · human-in-the-loop approvals · local inference (`llama.cpp` / GGUF) · MCP & ACP protocols · SQLCipher · OpenAPI 3.1.
 
@@ -107,6 +109,6 @@ Modular Python toolkit uniting LDA, Word2Vec/Doc2Vec clustering, Random Forest, 
 ## Connect
 
 - **Resume:** [Download Aaron N. Horvitz Resume (PDF)](./assets/Aaron-N-Horvitz-Resume.pdf)
-- **Open-Source Org:** [github.com/IsagoAI](https://github.com/IsagoAI)
+- **Isago AI Organization:** [github.com/IsagoAI](https://github.com/IsagoAI) *(public `v0.2` repositories launching January 2027 — private walkthroughs available for interviews)*
 - **GitHub:** [github.com/AaronNHorvitz](https://github.com/AaronNHorvitz)
 - **LinkedIn:** [linkedin.com/in/aaron-horvitz-a666215](https://www.linkedin.com/in/aaron-horvitz-a666215)
